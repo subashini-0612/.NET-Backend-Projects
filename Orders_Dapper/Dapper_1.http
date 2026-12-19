@@ -1,0 +1,6 @@
+@Dapper_1_HostAddress = http://localhost:5042
+
+GET {{Dapper_1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
